@@ -1,0 +1,9 @@
+# Local scratch
+*.log
+/out/
+# Never commit game files, saves or dumps
+*.sav
+*.pak
+*.utoc
+*.ucas
+/dumps/
